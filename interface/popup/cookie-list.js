@@ -32,7 +32,7 @@
 
         $('#create-cookie').click(function (e) {
             $('#cookie-container').html('');
-            $('#pageTitle').text('Cookie Editor - Create a Cookie');
+            $('#pageTitle h1').text('Cookie Editor - Create a Cookie');
 
             var form = createHtmlFormCookie('', '', '');
             form.addClass('create');
@@ -94,7 +94,7 @@
         cookieHandler.getAllCookies(function (cookies) {
             cookies = cookies.sort(sortCookiesByName);
             loadedCookies = cookies;
-            $('#pageTitle').text('Cookie Editor');
+            $('#pageTitle h1').text('Cookie Editor');
             $('.button-bar').removeClass('active');
             $('.button-bar#button-bar-default').addClass('active');
 

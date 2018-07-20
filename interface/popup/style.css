@@ -25,7 +25,6 @@ body * {
     margin: 5px 0;
     
     white-space: nowrap;
-    overflow: hidden;
     text-overflow: ellipsis;
     min-width: 0;
 }
@@ -161,6 +160,8 @@ body, .expando, #cookie-container {
     height: 41px;
     margin-top: -1px;
     padding: 0;
+    -moz-user-select: none;
+    user-select: none;
 }
 .panel-section-footer-button {
     flex: 1 1 auto;
