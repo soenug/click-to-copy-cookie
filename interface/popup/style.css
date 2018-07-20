@@ -6,11 +6,16 @@ body {
     min-width: 500px;
     font-size: 12px;
     overflow: hidden;
+    font-family: "Segoe UI", Tahoma, sans-serif;
 }
 
 body * {
     box-sizing: border-box;
     text-align: start;
+}
+
+button::-moz-focus-inner {
+    border: 0;
 }
 
 .container {
@@ -24,7 +29,6 @@ body * {
     margin: 5px 0;
     
     white-space: nowrap;
-    overflow: hidden;
     text-overflow: ellipsis;
     min-width: 0;
 }
@@ -121,11 +125,13 @@ label {
 .action-btns {
     display: flex;
     flex-direction: column;
+    align-items: stretch;
     padding-top: 26px;
     padding: 4px;
 }
 
 .action-btns button {
+    flex: 1 1 auto;
     border: none;
     background-color: transparent;
     cursor: pointer;
@@ -160,6 +166,8 @@ body, .expando, #cookie-container {
     height: 41px;
     margin-top: -1px;
     padding: 0;
+    -moz-user-select: none;
+    user-select: none;
 }
 .panel-section-footer-button {
     flex: 1 1 auto;
